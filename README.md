@@ -10,4 +10,3 @@ Forked from [LineageOS/android_device_mediatek_sepolicy_vndr](https://github.com
 
 - **[LineageOS](https://github.com/LineageOS)** — Base MediaTek vendor SELinux policies (`device/mediatek/sepolicy_vndr`).
 - **[VoltageOS](https://github.com/VoltageOS)** — Power HAL (`power-libperfmgr`) interface packaging.
-- **[sksalapur](https://github.com/sksalapur)** — VoltageOS 17 `SEPolicy.mk` adaptation (`voltage-17`).
